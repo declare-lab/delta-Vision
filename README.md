@@ -1,6 +1,6 @@
 <div align="center">
 
-# δ-Vision
+# δ-Vision (ICLR 2027)
 
 ### Just MLPs: Efficient Visual State Reconstruction for Multimodal Language Models
 
